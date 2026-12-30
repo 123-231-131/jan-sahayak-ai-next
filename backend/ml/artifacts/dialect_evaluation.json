@@ -1,0 +1,9 @@
+{
+  "model_trained": false,
+  "status": "insufficient_audio_data",
+  "total_clips": 0,
+  "unique_speakers": 0,
+  "classes_present": [],
+  "message": "Need at least 12 clips across >=2 dialect classes and >=4 distinct speakers for a valid speaker-wise train/test evaluation. Currently running lexical baseline.",
+  "note": "Do NOT claim high accuracy using only 5-10 recordings."
+}
