@@ -1,0 +1,42 @@
+# Python / Virtual Environment
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Secrets & Environment Variables (NEVER COMMIT!)
+.env
+.env.*
+!.env.example
+backend/.env
+frontend/.env
+
+# Local Private / Runtime Data (NEVER COMMIT!)
+data/applications.json
+data/users.json
+data/conversations.json
+backend/data/applications.json
+backend/data/users.json
+backend/data/conversations.json
+ml/artifacts/*.joblib
+backend/ml/artifacts/*.joblib
+
+# Node / Build Outputs
+node_modules/
+dist/
+frontend/node_modules/
+frontend/dist/
+
+# OS / Editor / Logs
+.DS_Store
+Thumbs.db
+*.log
+.vscode/
+.idea/
+
+# Test and static-analysis outputs
+.coverage
+htmlcov/
+.ruff_cache/
+.mypy_cache/
