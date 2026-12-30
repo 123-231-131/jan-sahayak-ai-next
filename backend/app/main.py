@@ -22,6 +22,7 @@ from app.modules.auth import (
     login_user,
     register_user,
     require_auth,
+    require_admin,
     require_auth_or_guest,
     update_user_language,
     verify_token,
@@ -1175,7 +1176,7 @@ def explain_scheme_with_gemini(
 
 
 @app.post("/api/schemes/update")
-def update_scheme(scheme: dict, user: PublicUser = Depends(require_auth)):
+def update_scheme(scheme: dict, user: PublicUser = Depends(require_admin)):
     try:
         saved = rag_engine.upsert_scheme(scheme)
         return {"status": "updated", "scheme": saved}
@@ -1184,7 +1185,7 @@ def update_scheme(scheme: dict, user: PublicUser = Depends(require_auth)):
 
 
 @app.post("/api/schemes/reload")
-def reload_schemes(user: PublicUser = Depends(require_auth)):
+def reload_schemes(user: PublicUser = Depends(require_admin)):
     count = rag_engine.reload()
     return {"status": "reloaded", "count": count}
 
