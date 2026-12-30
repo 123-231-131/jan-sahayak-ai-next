@@ -376,6 +376,10 @@ class GovernmentKnowledgeEngine:
             "मेरा", "मेरी", "और", "आय", "aadhaar", "aadhar", "आधार", "बनवायबो", "बनावें", "मिल", "सके", "बा", "के",
         }
         raw_tokens_all = _tokenize(raw_user_query or query)
+        # Ignore the visible redaction marker when matching scheme names and scoring.
+        pii_placeholders = {"xxxx", "redacted", "masked", "pii"}
+        masked_aadhaar = re.search(r"\bX{4}[- ]X{4}[- ](\d{4})\b", raw_user_query or query, re.IGNORECASE)
+        masked_aadhaar_tail = masked_aadhaar.group(1) if masked_aadhaar else None
         # Skip RAG cleanly on obvious non-civic / absurd queries (biryani, Mars rocket, etc.)
         from app.providers.web_search import NON_CIVIC_NOISE_RE
         if NON_CIVIC_NOISE_RE.search(raw_user_query or query):
@@ -394,6 +398,8 @@ class GovernmentKnowledgeEngine:
             if len(t) >= 3
             and t not in GENERIC_SCHEME_WORDS
             and t not in ABBREVIATION_MAP
+            and t not in pii_placeholders
+            and t != masked_aadhaar_tail
             and not re.fullmatch(r"[\u0900-\u097F0-9]+", t)
         ]
         # Does the user appear to be naming a specific scheme (e.g. 'subhadra yojana', 'pm vishwakarma', 'cm kamal')?
@@ -404,6 +410,8 @@ class GovernmentKnowledgeEngine:
             t for t in q_tokens
             if len(t) >= 3
             and t not in GENERIC_SCHEME_WORDS
+            and t not in pii_placeholders
+            and t != masked_aadhaar_tail
             and not re.fullmatch(r"[\u0900-\u097F]+", t)
         }
 
