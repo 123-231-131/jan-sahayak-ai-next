@@ -373,7 +373,7 @@ class GovernmentKnowledgeEngine:
             "lucknow", "delhi", "mumbai", "kolkata", "chennai", "patna", "bhopal", "jaipur",
             "योजना", "सरकारी", "सहायता", "नियम", "बतावा", "चाहिए", "खातिर", "अपनो", "मोय",
             "हमरा", "हमार", "हमरी", "कौनो", "कउनो", "होइ", "सालाना", "हजार", "पचास", "कौन",
-            "मेरा", "मेरी", "और", "आय", "आधार", "बनवायबो", "बनावें", "मिल", "सके", "बा", "के",
+            "मेरा", "मेरी", "और", "आय", "aadhaar", "aadhar", "आधार", "बनवायबो", "बनावें", "मिल", "सके", "बा", "के",
         }
         raw_tokens_all = _tokenize(raw_user_query or query)
         # Skip RAG cleanly on obvious non-civic / absurd queries (biryani, Mars rocket, etc.)
@@ -455,7 +455,7 @@ class GovernmentKnowledgeEngine:
                 matched_schemes=[],
                 verified_facts_summary=(
                     "Verified information for this specific request is NOT available in the current "
-                    "6-scheme Jan-Sahayak knowledge base."
+                    "3,403-scheme Jan-Sahayak knowledge base."
                 ),
                 general_guidance_note=(
                     "General guidance: Please visit https://www.myscheme.gov.in or your nearest CSC "

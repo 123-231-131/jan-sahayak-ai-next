@@ -40,7 +40,7 @@ CIVIC_OR_SCHEME_RE = re.compile(
 
 # Obvious non-civic / absurd queries that should never burn search credits
 NON_CIVIC_NOISE_RE = re.compile(
-    r"\b(biryani|recipe|pizza|burger|movie|cricket\s+score|ipl|song|lyrics|joke|weather|mars\s+colony|alien|ufo|spaceship|rocket\s+ticket)\b",
+    r"\b(biryani|recipe|pizza|burger|movie|cricket\s+score|ipl|song|lyrics|joke|weather|mars\s+(?:colony|rocket)|alien|ufo|spaceship|rocket\s+(?:ticket|launch))\b",
     flags=re.IGNORECASE,
 )
 
