@@ -1,0 +1,108 @@
+{
+  "classes": ["Standard Hindi", "Bhojpuri", "Awadhi", "Braj"],
+  "review_status": "NEEDS_NATIVE_SPEAKER_REVIEW",
+  "description": "Seed lexical corpus for Hindi-belt dialect marker scoring (needs native-speaker review). Regional vocabulary is used alongside Gemini contextual analysis and optional acoustic ML features — never treated as a separate language from Hindi family context without explicit evidence.",
+  "markers": {
+    "Standard Hindi": {
+      "high_weight": ["चाहिए", "मेरी", "मेरे", "मेरा", "नहीं", "आ रही", "आ रहा", "कैसे", "क्या", "करना", "कृपया", "मुझे", "हमारी", "chahiye", "mujhe", "meri", "mere", "nahi", "kaise", "kya", "karni", "karna", "krpya"],
+      "medium_weight": ["है", "हैं", "था", "होगी", "होगा", "मिलेगी", "मिलेगा", "आवेदन", "योजना", "hai", "hain", "hoga", "milegi", "milega", "yojana", "bataiye"],
+      "replacements": {}
+    },
+    "Bhojpuri": {
+      "high_weight": ["हमरा", "हमार", "तोहरा", "राउर", "चाही", "बा", "बाटे", "बाड़े", "नइखे", "नईखे", "नाही", "काहे", "कइसे", "बानी", "रहल", "कईल", "होई", "लड़िकी", "hamra", "hamar", "tohra", "raur", "chahi", "bate", "baade", "naikhe", "kahe", "bani", "rahal", "kail", "hoi", "aail", "gail", "bhail"],
+      "medium_weight": ["के", "का", "ई", "ऊ", "हवे", "लगा", "बतावा", "करा", "देखी", "batawa", "hwe", "e", "uu", "ka", "batao na", "dekhin", "kareke"],
+      "replacements": {
+        "हमरा": "मुझे",
+        "हमार": "मेरा/हमारी",
+        "तोहरा": "आपको",
+        "राउर": "आपका",
+        "चाही": "चाहिए",
+        "नइखे": "नहीं है",
+        "नईखे": "नहीं है",
+        "बाटे": "है",
+        "बा": "है",
+        "कइसे": "कैसे",
+        "होई": "होगा",
+        "लड़िकी": "बेटी",
+        "hamra": "mujhe",
+        "hamar": "meri",
+        "raur": "aapka",
+        "chahi": "chahiye",
+        "naikhe": "nahi hai",
+        "bate": "hai",
+        "aail": "aayi",
+        "bhail": "hua",
+        "gail": "gaya",
+        "batawa": "bataiye",
+        "kail": "kiya",
+        "hoi": "hoga"
+      }
+    },
+    "Awadhi": {
+      "high_weight": ["हमका", "हमरे", "हमरी", "तुम्हका", "तोर", "मोर", "अहै", "अहीं", "हउवै", "नाहिं", "नाहीं", "कहब", "कइसन", "कौनो", "कउनो", "किहिन", "भवा", "मिलै", "चाहीत", "बिटिया", "गवा", "आवा", "होइ", "hamka", "hamre", "hamri", "mor", "tor", "ahai", "ahin", "nahin", "kaisan", "kauno", "kihin", "bhawa", "bawa", "milai", "gawa", "chahit", "aawa"],
+      "medium_weight": ["तोहार", "कवन", "कउन", "लाग", "जाय", "हवै", "kavan", "kaun", "hawai", "laag"],
+      "replacements": {
+        "हमका": "मुझे",
+        "हमरे": "हमारे",
+        "मोर": "मेरा",
+        "तोर": "तुम्हारा",
+        "अहै": "है",
+        "नाहिं": "नहीं",
+        "नाहीं": "नहीं",
+        "कइसन": "कैसे",
+        "भवा": "हुआ",
+        "गवा": "गया",
+        "आवा": "आया",
+        "मिलै": "मिले",
+        "बिटिया": "बेटी",
+        "hamka": "mujhe",
+        "hamre": "hamare",
+        "mor": "mera",
+        "ahai": "hai",
+        "nahin": "nahi",
+        "kaisan": "kaisa",
+        "bhawa": "hua",
+        "milai": "mile"
+      }
+    },
+    "Braj": {
+      "high_weight": ["मोय", "मोको", "म्हारो", "तेरो", "मेरो", "हतो", "हती", "हते", "नाय", "नाई", "कहा", "कैसे", "जाइ", "आइ", "भई", "भयौ", "मिलैगो", "चाहिएगो", "मोड़ी", "moy", "moko", "mharo", "tero", "mero", "hato", "hati", "hate", "naay", "bhayo", "bhaee", "milaigo", "karo"],
+      "medium_weight": ["क्यों", "हौं", "तैं", "वाको", "याको", "जाको", "batao", "vako", "yako", "jako", "haun"],
+      "replacements": {
+        "मोय": "मुझे",
+        "मोको": "मुझे",
+        "म्हारो": "मेरा",
+        "मेरो": "मेरा",
+        "तेरो": "तेरा",
+        "हतो": "था",
+        "हती": "थी",
+        "नाय": "नहीं",
+        "भयौ": "हुआ",
+        "भई": "हुई",
+        "मिलैगो": "मिलेगा",
+        "मोड़ी": "बेटी",
+        "moy": "mujhe",
+        "moko": "mujhe",
+        "mharo": "mera",
+        "mero": "mera",
+        "hato": "tha",
+        "hati": "thi",
+        "naay": "nahi",
+        "bhayo": "hua",
+        "milaigo": "milega"
+      }
+    }
+  },
+  "sample_utterances": [
+    {"text": "मुझे अपनी बेटी की छात्रवृत्ति चाहिए।", "dialect": "Standard Hindi", "language": "Hindi"},
+    {"text": "हमरा बेटी के छात्रवृत्ति चाही, बतावा कइसे आवेदन होई।", "dialect": "Bhojpuri", "language": "Hindi"},
+    {"text": "हमका अपन बिटिया खातिर स्कॉलरशिप के जानकारी चाही, कइसन कागज लाग अहै?", "dialect": "Awadhi", "language": "Hinglish"},
+    {"text": "मोय अपनी बेटी की छात्रवृत्ति के बारे में बताओ, पैसा कब मिलैगो?", "dialect": "Braj", "language": "Hindi"},
+    {"text": "Sir, mere area mein water supply nahi aa rahi.", "dialect": "Standard Hindi", "language": "Hinglish"},
+    {"text": "I want to check eligibility for Ayushman Bharat health card.", "dialect": "Standard Hindi", "language": "English"},
+    {"text": "Hamar khet ke PM-KISAN kist abhi tak na aail ba.", "dialect": "Bhojpuri", "language": "Hinglish"},
+    {"text": "Mera ghar kaccha hai, PMAY awas yojana mein kaise apply karein?", "dialect": "Standard Hindi", "language": "Hinglish"},
+    {"text": "Hamka PM-KISAN wala paisa na mila ahai.", "dialect": "Awadhi", "language": "Hinglish"},
+    {"text": "Moko Ayushman card banwano hai, kaun se kagaz lagange?", "dialect": "Braj", "language": "Hinglish"}
+  ]
+}

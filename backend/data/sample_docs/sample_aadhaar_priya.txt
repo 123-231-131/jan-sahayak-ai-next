@@ -1,0 +1,6 @@
+AADHAAR CARD (SAMPLE)
+Name: Priya Kumari
+DOB: 14/05/2010
+Gender: Female
+ID: 9999 8888 1234
+Address: Lucknow, Uttar Pradesh

@@ -1,0 +1,58 @@
+[
+  {
+    "id": "preset-scholarship-hi",
+    "label": "Hindi — Daughter Scholarship",
+    "text": "Mujhe apni beti ki scholarship chahiye, UP mein rehte hain aur income 2 lakh hai.",
+    "expected_language": "Hinglish",
+    "expected_dialect": "Standard Hindi",
+    "expected_intent": "scholarship_application"
+  },
+  {
+    "id": "preset-scholarship-bho",
+    "label": "Bhojpuri — Beti Scholarship",
+    "text": "हमरा बेटी के छात्रवृत्ति चाही, बतावा कइसे आवेदन होई और कवन कागज बाटे।",
+    "expected_language": "Hindi",
+    "expected_dialect": "Bhojpuri",
+    "expected_intent": "scholarship_application"
+  },
+  {
+    "id": "preset-water-codemix",
+    "label": "Hinglish — Water Supply Grievance",
+    "text": "Sir, mere area mein water supply nahi aa rahi teen din se.",
+    "expected_language": "Hinglish",
+    "expected_dialect": "Standard Hindi",
+    "expected_intent": "water_supply_grievance"
+  },
+  {
+    "id": "preset-kisan-awadhi",
+    "label": "Awadhi — PM-KISAN Kist",
+    "text": "हमका पीएम किसान के किस्त नाहिं मिलै अहै, कइसन जांच होई?",
+    "expected_language": "Hindi",
+    "expected_dialect": "Awadhi",
+    "expected_intent": "agriculture_subsidy"
+  },
+  {
+    "id": "preset-ayushman-braj",
+    "label": "Braj — Ayushman Card",
+    "text": "मोय आयुष्मान कार्ड बनवानो हतो, अस्पताल में इलाज मिलैगो?",
+    "expected_language": "Hindi",
+    "expected_dialect": "Braj",
+    "expected_intent": "healthcare_eligibility"
+  },
+  {
+    "id": "preset-housing-en",
+    "label": "English — PMAY Housing",
+    "text": "My family does not own a pucca house and annual income is 250000. Can we apply for PMAY?",
+    "expected_language": "English",
+    "expected_dialect": "Standard Hindi",
+    "expected_intent": "housing_assistance"
+  },
+  {
+    "id": "preset-ambiguous",
+    "label": "Short / Ambiguous (Uncertainty Test)",
+    "text": "hello",
+    "expected_language": "English",
+    "expected_dialect": "Uncertain",
+    "expected_intent": "unknown"
+  }
+]
