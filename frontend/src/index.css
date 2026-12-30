@@ -1,0 +1,193 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: "Inter", "Noto Sans Devanagari", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+/* ================= LIGHT MODE (AI Brain — Tricolor Clean Theme) ================= */
+body {
+  background:
+    radial-gradient(circle at 12% 10%, rgba(249, 115, 22, 0.06), transparent 36%),
+    radial-gradient(circle at 88% 15%, rgba(21, 128, 61, 0.06), transparent 38%),
+    #f8fafc;
+  color: #0f172a;
+}
+
+/* ================= DARK MODE (Stitch: Midnight Voice & Chakra) ================= */
+html.dark body {
+  background:
+    radial-gradient(circle at 18% 12%, rgba(249, 115, 22, 0.08), transparent 34%),
+    radial-gradient(circle at 52% 18%, rgba(56, 189, 248, 0.14), transparent 46%),
+    radial-gradient(circle at 86% 84%, rgba(34, 197, 94, 0.08), transparent 38%),
+    #06101c;
+  color: #f8fafc;
+}
+
+html.dark .bg-white {
+  background-color: rgba(11, 21, 41, 0.86);
+  backdrop-filter: blur(12px);
+}
+
+html.dark .bg-slate-50,
+html.dark .bg-slate-50\/40 {
+  background-color: rgba(4, 11, 24, 0.86);
+}
+
+html.dark .bg-slate-100 {
+  background-color: rgba(17, 31, 56, 0.85);
+}
+
+html.dark .border-slate-200,
+html.dark .border-slate-100 {
+  border-color: #1e3a5f;
+}
+
+html.dark .border-slate-300 {
+  border-color: rgba(100, 116, 139, 0.4);
+}
+
+html.dark .text-slate-900 {
+  color: #f8fafc;
+}
+
+html.dark .text-slate-800 {
+  color: #e2e8f0;
+}
+
+html.dark .text-slate-700 {
+  color: #cbd5e1;
+}
+
+html.dark .text-slate-600,
+html.dark .text-slate-500 {
+  color: #94a3b8;
+}
+
+html.dark .text-slate-400 {
+  color: #64748b;
+}
+
+html.dark input,
+html.dark textarea,
+html.dark select {
+  background-color: rgba(6, 14, 29, 0.92);
+  color: #f1f5f9;
+  border-color: rgba(71, 85, 105, 0.65);
+}
+
+html.dark .bg-brand-50,
+html.dark .bg-brand-50\/40,
+html.dark .bg-brand-50\/50 {
+  background-color: rgba(37, 99, 235, 0.16);
+}
+
+html.dark .bg-emerald-50,
+html.dark .bg-emerald-50\/40 {
+  background-color: rgba(6, 95, 70, 0.25);
+}
+
+html.dark .bg-amber-50 {
+  background-color: rgba(146, 64, 14, 0.24);
+}
+
+html.dark .bg-red-50 {
+  background-color: rgba(153, 27, 27, 0.24);
+}
+
+html.dark .text-brand-700,
+html.dark .text-brand-600 {
+  color: #93c5fd;
+}
+
+html.dark .text-amber-800 {
+  color: #fcd34d;
+}
+
+html.dark .text-emerald-800,
+html.dark .text-emerald-900,
+html.dark .text-emerald-700 {
+  color: #6ee7b7;
+}
+
+html.dark .text-red-700 {
+  color: #fca5a5;
+}
+
+html.dark .border-brand-100,
+html.dark .border-brand-200 {
+  border-color: rgba(59, 130, 246, 0.35);
+}
+
+html.dark .border-emerald-200 {
+  border-color: rgba(16, 185, 129, 0.35);
+}
+
+html.dark .border-amber-200 {
+  border-color: rgba(245, 158, 11, 0.35);
+}
+
+html.dark .border-red-200 {
+  border-color: rgba(239, 68, 68, 0.35);
+}
+
+/* Soft edge masking so AI Brain hero art blends seamlessly into background */
+.hero-art-mask {
+  -webkit-mask-image: radial-gradient(ellipse 84% 88% at 50% 50%, #000 62%, transparent 100%);
+  mask-image: radial-gradient(ellipse 84% 88% at 50% 50%, #000 62%, transparent 100%);
+}
+
+/* Glowing hero CTA button matching Stitch Midnight Voice & Tricolor Clean */
+html.dark .cta-voice-btn {
+  background: linear-gradient(135deg, #38bdf8 0%, #2563eb 100%);
+  box-shadow: 0 0 26px rgba(56, 189, 248, 0.36);
+}
+html:not(.dark) .cta-voice-btn {
+  background: linear-gradient(135deg, #15803d 0%, #166534 100%);
+  box-shadow: 0 10px 24px rgba(21, 128, 61, 0.28);
+}
+
+/* Concentric soundwave pulse for active voice controls */
+@keyframes voicePulseRing {
+  0% {
+    box-shadow: 0 0 0 0 rgba(249, 115, 22, 0.55);
+  }
+  70% {
+    box-shadow: 0 0 0 14px rgba(249, 115, 22, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(249, 115, 22, 0);
+  }
+}
+
+.voice-listening-ring {
+  animation: voicePulseRing 1.5s ease-out infinite;
+}
+
+.font-mono {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Glass card subtle glow */
+.glass-service-card {
+  transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+.glass-service-card:hover {
+  transform: translateY(-2px);
+}
+html.dark .glass-service-card:hover {
+  border-color: rgba(56, 189, 248, 0.6);
+  box-shadow: 0 0 24px rgba(56, 189, 248, 0.2);
+}
+html:not(.dark) .glass-service-card:hover {
+  border-color: rgba(21, 128, 61, 0.45);
+  box-shadow: 0 8px 20px rgba(15, 23, 42, 0.08);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .voice-listening-ring {
+    animation: none;
+  }
+}
