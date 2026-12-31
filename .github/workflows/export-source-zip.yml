@@ -1,0 +1,35 @@
+name: Export repository ZIP
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  export-source:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Ensure private runtime files are not tracked
+        shell: bash
+        run: |
+          if git ls-files | grep -E '(^|/)(\.env|users\.json|conversations\.json|applications\.json)$'; then
+            echo "Refusing to package private runtime files."
+            exit 1
+          fi
+
+      - name: Create source ZIP
+        run: git archive --format=zip --prefix=jan-sahayak-ai-next/ --output=jan-sahayak-ai-next-main.zip HEAD
+
+      - name: Upload ZIP artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: jan-sahayak-ai-next-main
+          path: jan-sahayak-ai-next-main.zip
+          if-no-files-found: error
+          retention-days: 1
